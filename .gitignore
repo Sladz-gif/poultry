@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.env
+
+# Model runs & logs
+runs/
+*.log
+
+# Databases
+*.db
+
+# Large files
+*.mp4
+*.avi
+
+# OS
+.DS_Store
+Thumbs.db

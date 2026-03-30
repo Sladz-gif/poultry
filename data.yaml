@@ -1,0 +1,22 @@
+names:
+- --Sick Chicken
+- 500 gm
+- Bad cover
+- Bleeding
+- Chicken
+- Dead chicken
+- Dirty collector
+- Healthy Broiler
+- Pendulous Crop
+- Poop chicken
+- Stressed chicken
+- Unhealthy eye
+- lethargic chicken
+- sick leg
+- slipped tendons
+- egg
+nc: 16
+path: /content/UnifiedDataset
+test: test/images
+train: train/images
+val: valid/images
